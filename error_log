@@ -1,0 +1,1477 @@
+[24-Feb-2026 13:13:29 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:36 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:37 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:38 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:13:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:18:44 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:18:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:18:46 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:18:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:23:26 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:23:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:23:32 Asia/Ho_Chi_Minh] PHP Warning:  require_once(config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:23:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required 'config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:56 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:58 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:59 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:25:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:02 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:02 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:26:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:28:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:28:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:32:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:32:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:32:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:32:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/test.php(2): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:39:11 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:13 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:14 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:16 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:39:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:49:00 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:49:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:52:51 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:52:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(4): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:52:55 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/app/app/config.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:52:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/app/app/config.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/app/db.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(4): require_once()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 2
+[24-Feb-2026 13:55:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:56:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:57:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 13:57:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 14:03:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 14:03:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 14:03:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 14:03:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(4): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[24-Feb-2026 14:06:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/test.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/test.php on line 2
+[24-Feb-2026 14:06:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/test.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/test.php on line 2
+[24-Feb-2026 14:09:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/test.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/test.php on line 2
+[24-Feb-2026 14:09:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/test.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/test.php on line 2
+[24-Feb-2026 14:09:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_admin'@'localhost' (using password: YES) in /home/nhthohjy/public_html/test.php:2
+Stack trace:
+#0 /home/nhthohjy/public_html/test.php(2): mysqli->__construct('localhost', 'nhthohjy_admin', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/test.php on line 2
+[24-Feb-2026 21:17:59 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/controllers/../views/job_detail.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/controllers/jobController.php on line 47
+[24-Feb-2026 21:17:59 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/controllers/../views/job_detail.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/controllers/jobController.php on line 47
+[24-Feb-2026 21:17:59 Asia/Ho_Chi_Minh] PHP Warning:  include(): Failed opening '/home/nhthohjy/public_html/controllers/../views/job_detail.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/controllers/jobController.php on line 47
+[24-Feb-2026 21:28:33 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/nhthohjy/public_html/index.php on line 76
+[24-Feb-2026 21:28:43 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/nhthohjy/public_html/index.php on line 76
+[24-Feb-2026 21:28:50 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/nhthohjy/public_html/index.php on line 76
+[24-Feb-2026 21:28:54 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token "case", expecting end of file in /home/nhthohjy/public_html/index.php on line 76
+[24-Feb-2026 22:06:08 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:06:08 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:06:08 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:06:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:06:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:06:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:06:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:06:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:06:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:06:56 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:06:56 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:06:56 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:06:59 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:06:59 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:06:59 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:07:50 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:07:50 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:07:50 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:07:51 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:27 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:27 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:27 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:28 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:28 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:28 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:29 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:30 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:10:31 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:03 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:03 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:03 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:04 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:04 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:04 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:05 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:13:06 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:13:06 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:13:06 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:18:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:18:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:18:15 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[24-Feb-2026 22:18:39 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 25
+[24-Feb-2026 22:18:39 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 33
+[24-Feb-2026 22:18:39 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker_jobs.php on line 41
+[27-Feb-2026 05:33:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'JOB_ID' in 'WHERE' in /home/nhthohjy/public_html/controllers/jobController.php:142
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/jobController.php(142): mysqli->query('SELECT * FROM j...')
+#1 /home/nhthohjy/public_html/index.php(67): JobController->finishForm('JOB_ID')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/controllers/jobController.php on line 142
+[27-Feb-2026 05:36:37 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "name" in /home/nhthohjy/public_html/views/worker_finish_form.php on line 13
+[27-Feb-2026 05:36:37 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "name" in /home/nhthohjy/public_html/views/worker_finish_form.php on line 13
+[27-Feb-2026 16:09:18 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $extraServices in /home/nhthohjy/public_html/views/worker_finish_form.php on line 70
+[27-Feb-2026 16:09:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker_finish_form.php:70
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(47): include()
+#1 /home/nhthohjy/public_html/index.php(85): WorkerController->finishForm()
+#2 {main}
+  thrown in /home/nhthohjy/public_html/views/worker_finish_form.php on line 70
+[27-Feb-2026 16:14:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $extraServices in /home/nhthohjy/public_html/views/worker_finish_form.php on line 70
+[27-Feb-2026 16:14:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker_finish_form.php:70
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(47): include()
+#1 /home/nhthohjy/public_html/index.php(85): WorkerController->finishForm()
+#2 {main}
+  thrown in /home/nhthohjy/public_html/views/worker_finish_form.php on line 70
+[27-Feb-2026 16:23:23 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $extraServices in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 16:23:23 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 16:35:00 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $extraServices in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 16:35:00 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 16:51:15 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $extraServices in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 16:51:15 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker_finish_form.php on line 71
+[27-Feb-2026 18:20:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`nhthohjy_miniapp`.`job_items`, CONSTRAINT `job_items_ibfk_1` FOREIGN KEY (`job_id`) REFERENCES `jobs` (`id`) ON DELETE CASCADE) in /home/nhthohjy/public_html/controllers/workerController.php:75
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(75): mysqli_stmt->execute()
+#1 /home/nhthohjy/public_html/index.php(89): WorkerController->finishSubmit()
+#2 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 75
+[27-Feb-2026 18:40:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`nhthohjy_miniapp`.`job_items`, CONSTRAINT `job_items_ibfk_1` FOREIGN KEY (`job_id`) REFERENCES `jobs` (`id`) ON DELETE CASCADE) in /home/nhthohjy/public_html/controllers/workerController.php:87
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(87): mysqli_stmt->execute()
+#1 /home/nhthohjy/public_html/index.php(89): WorkerController->finishSubmit()
+#2 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 87
+[28-Feb-2026 22:18:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/workerController.php on line 13
+[28-Feb-2026 22:19:19 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/jobController.php on line 17
+[28-Feb-2026 22:21:02 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/jobController.php on line 17
+[28-Feb-2026 22:21:23 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/workerController.php on line 13
+[02-Mar-2026 22:04:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_phong'@'localhost' to database 'nhthohjy_miniappv2' in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_phong', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(6): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[02-Mar-2026 22:19:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_phong'@'localhost' to database 'nhthohjy_miniappv2' in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_phong', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(6): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[02-Mar-2026 22:21:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'nhthohjy_phong'@'localhost' to database 'nhthohjy_miniappv2' in /home/nhthohjy/public_html/app/db.php:4
+Stack trace:
+#0 /home/nhthohjy/public_html/app/db.php(4): mysqli->__construct('localhost', 'nhthohjy_phong', Object(SensitiveParameterValue), 'nhthohjy_miniap...')
+#1 /home/nhthohjy/public_html/index.php(11): require_once('/home/nhthohjy/...')
+#2 {main}
+  thrown in /home/nhthohjy/public_html/app/db.php on line 4
+[02-Mar-2026 22:31:45 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/workerController.php on line 13
+[02-Mar-2026 22:35:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(17): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[02-Mar-2026 22:36:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(17): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[02-Mar-2026 22:36:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(17): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[02-Mar-2026 22:38:41 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method WorkerController::updateStatus() in /home/nhthohjy/public_html/core/Router.php:42
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(33): Router::web('worker.update_s...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 42
+[03-Mar-2026 00:02:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 00:03:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 00:03:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 02:27:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 02:28:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 02:28:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 03:56:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 05:57:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 05:58:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 05:58:33 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 06:24:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 06:25:18 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 06:25:19 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 06:55:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 06:55:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 21:11:53 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 22:15:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 23:07:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[03-Mar-2026 23:33:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.vat_tu' doesn't exist in /home/nhthohjy/public_html/controllers/workerController.php:47
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(47): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(50): WorkerController->formHoanThanh()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('worker.hoan_tha...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 47
+[03-Mar-2026 23:41:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ten_vat_tu' in 'SELECT' in /home/nhthohjy/public_html/controllers/workerController.php:47
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(47): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(50): WorkerController->formHoanThanh()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('worker.hoan_tha...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 47
+[03-Mar-2026 23:41:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ten_vat_tu' in 'SELECT' in /home/nhthohjy/public_html/controllers/workerController.php:47
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(47): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(50): WorkerController->formHoanThanh()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('worker.hoan_tha...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 47
+[03-Mar-2026 23:46:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.tho_ky_nang' doesn't exist in /home/nhthohjy/public_html/controllers/workerController.php:62
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(62): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(50): WorkerController->formHoanThanh()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('worker.hoan_tha...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 62
+[03-Mar-2026 23:46:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.tho_ky_nang' doesn't exist in /home/nhthohjy/public_html/controllers/workerController.php:62
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/workerController.php(62): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(50): WorkerController->formHoanThanh()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('worker.hoan_tha...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/workerController.php on line 62
+[03-Mar-2026 23:52:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method WorkerController::finishSubmit() in /home/nhthohjy/public_html/api/index.php:43
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(28): require()
+#1 {main}
+  thrown in /home/nhthohjy/public_html/api/index.php on line 43
+[04-Mar-2026 01:14:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 04:02:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 07:17:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 07:32:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 11:44:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 12:30:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 14:08:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 16:26:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 18:56:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/postController.php:7
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/postController.php(7): mysqli->prepare('\r\n        SELEC...')
+#1 /home/nhthohjy/public_html/core/Router.php(18): home()
+#2 /home/nhthohjy/public_html/index.php(33): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/postController.php on line 7
+[04-Mar-2026 21:14:28 Asia/Ho_Chi_Minh] PHP Warning:  require_once(/home/nhthohjy/public_html/core/../controllers/PostController.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/core/Router.php on line 34
+[04-Mar-2026 21:14:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Failed opening required '/home/nhthohjy/public_html/core/../controllers/PostController.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/core/Router.php:34
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(33): Router::web('cong_viec.store')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 34
+[04-Mar-2026 21:19:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "postController" not found in /home/nhthohjy/public_html/core/Router.php:34
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(33): Router::web('cong_viec.store')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 34
+[04-Mar-2026 21:20:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "PostController" not found in /home/nhthohjy/public_html/core/Router.php:34
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(33): Router::web('cong_viec.store')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 34
+[04-Mar-2026 21:44:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/PostController.php:8
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(8): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(16): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(9): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 8
+[04-Mar-2026 21:44:12 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/PostController.php:8
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(8): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(16): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(9): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 8
+[04-Mar-2026 21:44:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'nhthohjy_miniappv2.posts' doesn't exist in /home/nhthohjy/public_html/controllers/PostController.php:8
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(8): mysqli->prepare('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(16): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 8
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:51:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 21:52:05 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/controllers/../views/job/job_create.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/controllers/JobController.php on line 6
+[04-Mar-2026 21:52:05 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/controllers/../views/job/job_create.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/controllers/JobController.php on line 6
+[04-Mar-2026 21:52:05 Asia/Ho_Chi_Minh] PHP Warning:  include(): Failed opening '/home/nhthohjy/public_html/controllers/../views/job/job_create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/controllers/JobController.php on line 6
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 21:58:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/job/job_create.php on line 39
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten" in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten" in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten" in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten" in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten" in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 22:13:28 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/admin/admin_assign.php on line 21
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[04-Mar-2026 23:34:55 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:01:48 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 04:30:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 06:18:58 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 13:52:14 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:35:34 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:36 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:39 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:43:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:43 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 17:58:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 19:14:17 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:31:32 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[05-Mar-2026 20:49:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/WorkerController.php on line 9
+[05-Mar-2026 21:00:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Class "DevController" not found in /home/nhthohjy/public_html/core/Router.php:70
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('dev.panel')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 70
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(layout/header.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 1
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(layout/header.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 1
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(): Failed opening 'layout/header.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 1
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(layout/footer.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 71
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(layout/footer.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 71
+[05-Mar-2026 21:02:32 Asia/Ho_Chi_Minh] PHP Warning:  include(): Failed opening 'layout/footer.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 71
+[05-Mar-2026 21:02:39 Asia/Ho_Chi_Minh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/nhthohjy/public_html/controllers/DevController.php on line 21
+[05-Mar-2026 21:02:39 Asia/Ho_Chi_Minh] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/nhthohjy/public_html/controllers/DevController.php:21) in /home/nhthohjy/public_html/controllers/DevController.php on line 26
+[05-Mar-2026 21:05:36 Asia/Ho_Chi_Minh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/nhthohjy/public_html/controllers/DevController.php on line 21
+[05-Mar-2026 21:05:36 Asia/Ho_Chi_Minh] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/nhthohjy/public_html/controllers/DevController.php:21) in /home/nhthohjy/public_html/controllers/DevController.php on line 26
+[05-Mar-2026 21:57:47 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 21:57:47 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 21:57:47 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 21:57:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 21:59:02 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 21:59:02 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 21:59:02 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 21:59:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:02:52 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:02:52 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:02:52 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:02:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:06:38 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:06:38 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:06:38 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:06:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:10:00 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:10:00 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:10:00 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:10:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:12:38 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:12:38 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:12:38 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:12:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:13:21 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:13:21 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:13:21 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:13:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:15:05 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:15:05 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:15:05 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:15:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:16:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:16:39 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:16:39 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:16:39 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:151
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 151
+[05-Mar-2026 22:19:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:19:20 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:19:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:19:20 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:22:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:22:16 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:22:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:22:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:27:21 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:27:21 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:27:21 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:27:21 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:10 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:10 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:10 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:43 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:43 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:52 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:52 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:30:52 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:30:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:33:22 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:33:22 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:33:22 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:33:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:33:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:33:40 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 22:33:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 22:33:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(54): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:11:02 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "user_id" in /home/nhthohjy/public_html/controllers/WorkerController.php on line 9
+[05-Mar-2026 23:11:46 Asia/Ho_Chi_Minh] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/nhthohjy/public_html/controllers/DevController.php on line 31
+[05-Mar-2026 23:11:46 Asia/Ho_Chi_Minh] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/nhthohjy/public_html/controllers/DevController.php:31) in /home/nhthohjy/public_html/controllers/DevController.php on line 34
+[05-Mar-2026 23:12:05 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:12:05 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:12:05 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:12:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(65): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:12:35 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:12:35 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:12:35 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:12:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(65): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:29:52 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "vai_tro" in /home/nhthohjy/public_html/views/dev/dev_panel.php on line 15
+[05-Mar-2026 23:43:00 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:43:00 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:43:00 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:43:00 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(139): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:46:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $inventory in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:46:20 Asia/Ho_Chi_Minh] PHP Warning:  foreach() argument must be of type array|object, null given in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 29
+[05-Mar-2026 23:46:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $bang_gia in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[05-Mar-2026 23:46:20 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:147
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(139): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 147
+[06-Mar-2026 00:02:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method WorkerController::finishForm() in /home/nhthohjy/public_html/core/Router.php:139
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 139
+[06-Mar-2026 00:02:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method WorkerController::finishForm() in /home/nhthohjy/public_html/core/Router.php:139
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 139
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $job in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 10
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 10
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $job in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 15
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 15
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $job in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 19
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 19
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $job in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 28
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Trying to access array offset on value of type null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 28
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $vat_tu in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 35
+[06-Mar-2026 00:07:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:35
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(139): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 35
+[06-Mar-2026 00:11:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ho_ten" in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 15
+[06-Mar-2026 00:11:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "so_dien_thoai" in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 19
+[06-Mar-2026 00:11:32 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $vat_tu in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 35
+[06-Mar-2026 00:11:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function fetch_assoc() on null in /home/nhthohjy/public_html/views/worker/worker_finish_form.php:35
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(111): include()
+#1 /home/nhthohjy/public_html/core/Router.php(139): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 35
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 00:54:16 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 01:02:31 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "id" in /home/nhthohjy/public_html/controllers/DevController.php on line 21
+[06-Mar-2026 01:02:31 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "role" in /home/nhthohjy/public_html/controllers/DevController.php on line 22
+[06-Mar-2026 01:02:31 Asia/Ho_Chi_Minh] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/nhthohjy/public_html/controllers/DevController.php:21) in /home/nhthohjy/public_html/controllers/DevController.php on line 24
+[06-Mar-2026 01:02:35 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "id" in /home/nhthohjy/public_html/controllers/DevController.php on line 21
+[06-Mar-2026 01:02:35 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "role" in /home/nhthohjy/public_html/controllers/DevController.php on line 22
+[06-Mar-2026 01:02:35 Asia/Ho_Chi_Minh] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/nhthohjy/public_html/controllers/DevController.php:21) in /home/nhthohjy/public_html/controllers/DevController.php on line 24
+[06-Mar-2026 01:02:54 Asia/Ho_Chi_Minh] PHP Warning:  Undefined variable $tho_id in /home/nhthohjy/public_html/controllers/WorkerController.php on line 125
+[06-Mar-2026 01:02:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 9 in /home/nhthohjy/public_html/controllers/WorkerController.php:116
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(116): mysqli->query('\r\n            S...')
+#1 /home/nhthohjy/public_html/core/Router.php(139): WorkerController->finishForm()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.finish')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/WorkerController.php on line 116
+[06-Mar-2026 01:06:47 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected token "endwhile" in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 168
+[06-Mar-2026 01:12:21 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected end of file in /home/nhthohjy/public_html/views/worker/worker_finish_form.php on line 256
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:44 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 12:34:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:22:46 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 20:52:20 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:40 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
+[06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
