@@ -48,6 +48,9 @@ $is_admin = isset($is_admin) ? (bool)$is_admin : false;
                 <td class="text-end"><strong><?= number_format((int)$hoa_don['tong_tien']) ?>₫</strong></td>
             </tr>
         </table>
+        <div class="small text-muted mt-2">
+            Lưu ý: Số tiền trên hóa đơn đã bao gồm thuế/phí theo cấu hình hiện tại.
+        </div>
     </div>
 </div>
 
@@ -66,14 +69,31 @@ $is_admin = isset($is_admin) ? (bool)$is_admin : false;
 <?php endif; ?>
 
 <?php if ($is_admin && empty($da_thanh_toan)): ?>
-<div class="card shadow-sm mb-3 border-primary">
-    <div class="card-body">
-        <form method="POST" action="?route=invoice.confirmPaid" onsubmit="return confirm('Xác nhận đã nhận đủ tiền thanh toán cho hóa đơn này?');">
-            <input type="hidden" name="hoa_don_id" value="<?= (int)$hoa_don['id'] ?>">
-            <button type="submit" class="btn btn-success">Xác nhận đã thanh toán</button>
-        </form>
+    <?php $hasComplaint = isset($hasComplaint) ? (bool)$hasComplaint : false; ?>
+    <div class="card shadow-sm mb-3 border-primary">
+        <div class="card-body">
+            <?php if ($hasComplaint): ?>
+                <div class="small text-muted mb-2">
+                    Có khiếu nại đang chờ xử lý. Admin quyết định thủ công:
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                    <form method="POST" action="?route=invoice.confirmPaid" onsubmit="return confirm('Xác nhận đã nhận đủ tiền và chấp nhận chi trả cho thợ?');">
+                        <input type="hidden" name="hoa_don_id" value="<?= (int)$hoa_don['id'] ?>">
+                        <button type="submit" class="btn btn-success">Chấp nhận chi trả</button>
+                    </form>
+                    <form method="POST" action="?route=invoice.rejectPaid" onsubmit="return confirm('Xác nhận đã nhận đủ tiền nhưng từ chối chi trả cho thợ?');">
+                        <input type="hidden" name="hoa_don_id" value="<?= (int)$hoa_don['id'] ?>">
+                        <button type="submit" class="btn btn-danger">Từ chối chi trả</button>
+                    </form>
+                </div>
+            <?php else: ?>
+                <form method="POST" action="?route=invoice.confirmPaid" onsubmit="return confirm('Xác nhận đã nhận đủ tiền thanh toán cho hóa đơn này?');">
+                    <input type="hidden" name="hoa_don_id" value="<?= (int)$hoa_don['id'] ?>">
+                    <button type="submit" class="btn btn-success">Xác nhận đã thanh toán</button>
+                </form>
+            <?php endif; ?>
+        </div>
     </div>
-</div>
 <?php endif; ?>
 
 </div>

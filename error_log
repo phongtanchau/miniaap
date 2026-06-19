@@ -1475,3 +1475,835 @@ Stack trace:
 [06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
 [06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Warning:  Undefined array key "ten_danh_muc" in /home/nhthohjy/public_html/views/public/home.php on line 27
 [06-Mar-2026 21:02:41 Asia/Ho_Chi_Minh] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/nhthohjy/public_html/views/public/home.php on line 27
+[12-Mar-2026 00:55:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 00:55:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 02:35:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 10:03:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 12:48:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 13:08:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 14:38:24 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 15:40:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 20:57:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 20:57:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 20:57:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[12-Mar-2026 21:42:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 01:46:40 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 06:04:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 06:28:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 09:57:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 11:11:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 11:20:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 14:13:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 16:12:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 16:12:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 16:12:35 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 18:22:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 18:22:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 18:55:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 18:55:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 18:55:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 19:42:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 19:42:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 19:42:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 19:42:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[13-Mar-2026 19:42:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 01:23:32 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 04:12:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 05:19:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 05:19:55 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 05:19:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 09:06:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 12:34:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 13:07:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 18:59:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[14-Mar-2026 18:59:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 00:52:42 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 02:41:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 02:41:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 09:23:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 13:03:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 13:03:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 16:15:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 16:15:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 16:15:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 16:16:56 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 16:51:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 18:31:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[15-Mar-2026 22:01:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 03:35:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 04:25:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 04:26:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 04:26:04 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 04:44:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 04:44:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 05:50:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 05:50:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 05:50:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 06:20:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 07:20:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 07:21:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 07:21:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 07:34:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 07:36:02 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 10:49:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 10:49:51 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 10:49:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 12:43:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 12:43:13 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 12:51:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 12:52:36 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 12:52:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 13:55:16 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 14:53:34 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 14:54:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 14:54:10 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 17:44:14 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 17:44:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 17:44:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[16-Mar-2026 19:43:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 02:01:43 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 02:02:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 02:18:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 03:26:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 03:51:22 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 07:48:57 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 07:48:58 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(201): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 10:25:34 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/views/customer/job_bill.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/customer/customer_bill.php on line 83
+[17-Mar-2026 10:25:34 Asia/Ho_Chi_Minh] PHP Warning:  include(/home/nhthohjy/public_html/views/customer/job_bill.php): Failed to open stream: No such file or directory in /home/nhthohjy/public_html/views/customer/customer_bill.php on line 83
+[17-Mar-2026 10:25:34 Asia/Ho_Chi_Minh] PHP Warning:  include(): Failed opening '/home/nhthohjy/public_html/views/customer/job_bill.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/nhthohjy/public_html/views/customer/customer_bill.php on line 83
+[17-Mar-2026 18:46:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 18:46:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 18:56:49 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 19:12:11 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 19:38:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 22:43:37 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(213): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[17-Mar-2026 23:28:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method WorkerController::wallet() in /home/nhthohjy/public_html/core/Router.php:219
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('worker.wallet')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 219
+[17-Mar-2026 23:30:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'so_du' in 'SELECT' in /home/nhthohjy/public_html/controllers/WorkerController.php:60
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/WorkerController.php(60): mysqli->prepare('SELECT COALESCE...')
+#1 /home/nhthohjy/public_html/core/Router.php(219): WorkerController->wallet()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('worker.wallet')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/WorkerController.php on line 60
+[18-Mar-2026 00:10:38 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(255): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:46:17 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:05 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:06 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:07 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[18-Mar-2026 00:55:08 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'mo_ta' in 'SELECT' in /home/nhthohjy/public_html/controllers/PostController.php:10
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/PostController.php(10): mysqli->query('SELECT id, ten ...')
+#1 /home/nhthohjy/public_html/core/Router.php(291): PostController->home()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('home')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/PostController.php on line 10
+[19-Mar-2026 10:10:31 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'vtk.nhom_id' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:298
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(298): mysqli->prepare('\n            SE...')
+#1 /home/nhthohjy/public_html/core/Router.php(345): AdminController->inventory()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 298
+[19-Mar-2026 11:34:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::inventoryGroups() in /home/nhthohjy/public_html/core/Router.php:381
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 381
+[19-Mar-2026 20:01:59 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::inventoryGroups() in /home/nhthohjy/public_html/core/Router.php:381
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 381
+[19-Mar-2026 20:08:27 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::inventoryGroups() in /home/nhthohjy/public_html/core/Router.php:381
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 381
+[19-Mar-2026 20:08:28 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::inventoryGroups() in /home/nhthohjy/public_html/core/Router.php:381
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory...')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 381
+[19-Mar-2026 21:30:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:883
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(883): mysqli->prepare('\n              ...')
+#1 /home/nhthohjy/public_html/core/Router.php(459): AdminController->laborGroups()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.labor.gro...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 883
+[19-Mar-2026 21:32:03 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'created_at' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:883
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(883): mysqli->prepare('\n              ...')
+#1 /home/nhthohjy/public_html/core/Router.php(459): AdminController->laborGroups()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.labor.gro...')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 883
+[19-Mar-2026 22:09:05 Asia/Ho_Chi_Minh] PHP Parse error:  Unclosed '{' on line 132 does not match ')' in /home/nhthohjy/public_html/views/admin/admin_worker_detail.php on line 134
+[21-Mar-2026 22:01:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method AdminController::config() in /home/nhthohjy/public_html/core/Router.php:525
+Stack trace:
+#0 /home/nhthohjy/public_html/index.php(13): Router::web('admin.config')
+#1 {main}
+  thrown in /home/nhthohjy/public_html/core/Router.php on line 525
+[15-Jun-2026 06:10:50 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'vtk.the_dong' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:773
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(773): mysqli->prepare('\n            SE...')
+#1 /home/nhthohjy/public_html/core/Router.php(601): AdminController->inventory()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 773
+[15-Jun-2026 06:10:52 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'vtk.the_dong' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:773
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(773): mysqli->prepare('\n            SE...')
+#1 /home/nhthohjy/public_html/core/Router.php(601): AdminController->inventory()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 773
+[15-Jun-2026 06:10:54 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'vtk.the_dong' in 'SELECT' in /home/nhthohjy/public_html/controllers/AdminController.php:773
+Stack trace:
+#0 /home/nhthohjy/public_html/controllers/AdminController.php(773): mysqli->prepare('\n            SE...')
+#1 /home/nhthohjy/public_html/core/Router.php(601): AdminController->inventory()
+#2 /home/nhthohjy/public_html/index.php(13): Router::web('admin.inventory')
+#3 {main}
+  thrown in /home/nhthohjy/public_html/controllers/AdminController.php on line 773

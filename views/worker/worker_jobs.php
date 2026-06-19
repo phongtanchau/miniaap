@@ -4,6 +4,22 @@
 
 <h5 class="mb-3">Công việc của tôi</h5>
 
+<?php if (isset($so_du)): ?>
+<div class="card mb-3">
+    <div class="card-body d-flex justify-content-between align-items-center">
+        <div>
+            <div class="small text-muted">Số dư hiện tại</div>
+            <div class="fw-bold text-success" style="font-size: 1.2rem;">
+                <?= number_format((int)$so_du) ?>₫
+            </div>
+        </div>
+        <a href="?route=worker.wallet" class="btn btn-outline-primary btn-sm">
+            Lịch sử chi trả
+        </a>
+    </div>
+</div>
+<?php endif; ?>
+
 <?php
 $moi_giao = array_filter($jobs, fn($j) => ($j['trang_thai'] ?? '') === 'DA_GIAO');
 $dang_lam = array_filter($jobs, fn($j) => in_array($j['trang_thai'] ?? '', ['DANG_DI_CHUYEN', 'DANG_LAM', 'BAO_CAO', 'CHO_THANH_TOAN'], true));
@@ -68,16 +84,18 @@ function trangThaiBadge($status) {
                 <input type="hidden" name="status" value="DANG_LAM">
                 <button type="submit" class="btn btn-info btn-sm w-100">Bắt đầu làm</button>
             </form>
-            <?php elseif ($st === 'DANG_LAM'): ?>
+            <?php elseif ($st === 'DANG_LAM' || $st === 'BAO_CAO'): ?>
             <a href="?route=worker.finish&id=<?= (int)$row['id'] ?>" class="btn btn-primary btn-sm w-100 mt-3">Làm xong (chụp hình & báo cáo vật tư)</a>
             <?php elseif ($st === 'CHO_THANH_TOAN'): ?>
             <div class="mt-3 d-flex gap-2">
-                <a href="?route=worker.finish&id=<?= (int)$row['id'] ?>" class="btn btn-outline-primary btn-sm flex-grow-1">Vật tư & hóa đơn</a>
-                <form method="post" action="?route=worker.updateStatus" class="flex-grow-1">
-                    <input type="hidden" name="job_id" value="<?= (int)$row['id'] ?>">
-                    <input type="hidden" name="status" value="HOAN_TAT">
-                    <button type="submit" class="btn btn-success btn-sm w-100">Đánh dấu hoàn thành</button>
-                </form>
+                <a href="?route=worker.finish&id=<?= (int)$row['id'] ?>" class="btn btn-outline-primary btn-sm flex-grow-1">Nhập vật tư, việc phát sinh</a>
+                <?php $tong = (int)($row['hoa_don_tong'] ?? 0); ?>
+                <span class="badge bg-warning text-dark align-self-center px-3 py-2">
+                    <?= $tong > 0 ? ('Tạm tính: ' . number_format($tong) . '₫') : 'Chờ báo giá' ?>
+                </span>
+            </div>
+            <div class="mt-2 small text-muted">
+                Chờ khách thanh toán. Admin xác nhận thanh toán sẽ tự chuyển sang Hoàn thành.
             </div>
             <?php else: ?>
             <div class="mt-2 small text-muted">Đang xử lý</div>

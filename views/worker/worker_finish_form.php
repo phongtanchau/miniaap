@@ -2,6 +2,12 @@
 
 <div class="container mt-3">
 
+<?php if (!empty($_GET['err']) && $_GET['err'] === 'vt_thieu'): ?>
+<div class="alert alert-danger">
+    Không đủ số lượng vật tư mang theo trong túi thợ. Vui lòng giảm số lượng hoặc xin cấp thêm từ kho.
+</div>
+<?php endif; ?>
+
 <div class="mb-3 d-flex justify-content-between align-items-center">
     <h5 class="mb-0">Hoàn thành công việc</h5>
     <a href="?route=worker.jobs" class="btn btn-outline-secondary btn-sm">Quay lại danh sách</a>

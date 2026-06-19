@@ -4,6 +4,10 @@
 
 <h4 class="mb-4">🛠 DEV CONTROL PANEL</h4>
 
+<p class="mb-3">
+    <a class="btn btn-outline-primary btn-sm" href="?route=admin.login">Đăng nhập Admin (SĐT + mật khẩu)</a>
+</p>
+
 <div class="card mb-3">
 <div class="card-body">
 

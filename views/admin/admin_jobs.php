@@ -55,6 +55,8 @@
                         <th>ID</th>
                         <th>Tiêu đề</th>
                         <th>Danh mục</th>
+                        <th>Tên khách</th>
+                        <th style="width: 140px;">SĐT khách</th>
                         <th>Thợ phụ trách</th>
                         <th>Địa chỉ</th>
                         <th>Trạng thái</th>
@@ -72,6 +74,8 @@
                             <?php endif; ?>
                         </td>
                         <td><?= htmlspecialchars($row['ten_danh_muc']) ?></td>
+                        <td><?= htmlspecialchars($row['ten_khach'] ?? '') ?></td>
+                        <td><?= htmlspecialchars($row['sdt_khach'] ?? '') ?></td>
                         <td>
                             <?= $row['ten_tho'] ? htmlspecialchars($row['ten_tho']) : '<span class="text-muted">Chưa giao</span>' ?>
                         </td>
@@ -116,10 +120,17 @@
                         </td>
                         <td>
                             <?php if ($row['trang_thai'] == 'MOI'): ?>
-                                <a href="?route=admin.assign&id=<?= $row['id'] ?>" 
-                                class="btn btn-sm btn-warning">
-                                Phân công
-                                </a>
+                                <?php $khBad = ((int)($row['khach_trang_thai'] ?? 1) === 0); ?>
+                                <?php if ($khBad): ?>
+                                    <span class="btn btn-sm btn-secondary disabled">
+                                        Khách không nghiêm túc
+                                    </span>
+                                <?php else: ?>
+                                    <a href="?route=admin.assign&id=<?= $row['id'] ?>"
+                                       class="btn btn-sm btn-warning">
+                                        Phân công
+                                    </a>
+                                <?php endif; ?>
                             
                             <?php elseif ($row['trang_thai'] == 'DA_GIAO'): ?>
                                 <span class="btn btn-sm btn-info disabled">
@@ -210,15 +221,28 @@
                     <div><strong>Thợ:</strong>
                         <?= $row['ten_tho'] ? htmlspecialchars($row['ten_tho']) : '<span class="text-muted">Chưa giao</span>' ?>
                     </div>
+                    <div><strong>Khách:</strong>
+                        <?= !empty($row['ten_khach']) ? htmlspecialchars($row['ten_khach']) : '<span class="text-muted">Không rõ</span>' ?>
+                        <?php if (!empty($row['sdt_khach'])): ?>
+                            <span class="text-muted"> (<?= htmlspecialchars($row['sdt_khach']) ?>)</span>
+                        <?php endif; ?>
+                    </div>
                     <div><strong>Địa chỉ:</strong> <?= htmlspecialchars($row['dia_chi']) ?></div>
                 </div>
 
                 <div class="mt-2 text-end">
                     <?php if ($row['trang_thai'] == 'MOI'): ?>
-                        <a href="?route=admin.assign&id=<?= $row['id'] ?>" 
-                           class="btn btn-sm btn-warning">
-                           Phân công
-                        </a>
+                        <?php $khBad = ((int)($row['khach_trang_thai'] ?? 1) === 0); ?>
+                        <?php if ($khBad): ?>
+                            <span class="btn btn-sm btn-secondary disabled">
+                                Khách không nghiêm túc
+                            </span>
+                        <?php else: ?>
+                            <a href="?route=admin.assign&id=<?= $row['id'] ?>"
+                               class="btn btn-sm btn-warning">
+                               Phân công
+                            </a>
+                        <?php endif; ?>
                     
                     <?php elseif ($row['trang_thai'] == 'DA_GIAO'): ?>
                         <span class="btn btn-sm btn-info disabled">

@@ -1,28 +1,15 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Hóa đơn dự kiến</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body { font-size: 16px; }
-        .bill-card { max-width: 600px; margin: 0 auto; }
-        .bill-title { font-size: 1.25rem; font-weight: 700; border-bottom: 2px solid #0d6efd; padding-bottom: 0.5rem; }
-        .tong-du-kien { font-size: 1.15rem; font-weight: 700; }
-    </style>
-</head>
-<body class="bg-light">
+<?php include __DIR__ . '/../layout/header.php'; ?>
 
-<div class="container py-4">
-    <div class="bill-card card shadow-sm">
+<div class="container mt-3">
+
+    <div class="card shadow-sm">
         <div class="card-body">
-            <h5 class="bill-title mb-3">Hóa đơn tóm tắt – Dự kiến</h5>
+            <h5 class="mb-3 pb-2 border-bottom border-2 border-primary fw-bold">Hóa đơn tóm tắt – Dự kiến</h5>
 
             <div class="mb-3">
                 <strong>Đơn hàng:</strong> <?= htmlspecialchars($job['tieu_de'] ?? '') ?><br>
                 <strong>Danh mục:</strong> <?= htmlspecialchars($job['ten_danh_muc'] ?? '') ?><br>
-                <strong>Địa chỉ:</strong> <?= htmlspecialchars($job['dia_chi'] ?? '') ?><?= ($job['vi_do'] && $job['kinh_do']) ? ' (có tọa độ)' : '' ?><br>
+                <strong>Địa chỉ:</strong> <?= htmlspecialchars($job['dia_chi'] ?? '') ?><?= (!empty($job['vi_do']) && !empty($job['kinh_do'])) ? ' (có tọa độ)' : '' ?><br>
                 <?php if (!empty($job['thoi_gian_hen'])): ?>
                     <strong>Hẹn:</strong> <?= htmlspecialchars($job['thoi_gian_hen']) ?><br>
                 <?php endif; ?>
@@ -39,16 +26,16 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <?php 
+                    <?php
                     $stt = 0;
-                    foreach (($bill_lines ?? []) as $line): 
+                    foreach (($bill_lines ?? []) as $line):
                         $stt++;
                     ?>
                     <tr>
                         <td><?= $stt ?></td>
                         <td>
                             <?= htmlspecialchars($line['ten']) ?>
-                            <?php if ($line['trong_goi']): ?><span class="badge bg-info">Trọn gói</span><?php endif; ?>
+                            <?php if (!empty($line['trong_goi'])): ?><span class="badge bg-info">Trọn gói</span><?php endif; ?>
                         </td>
                         <td class="text-center"><?= (int)$line['so_luong'] ?></td>
                         <td class="text-end small"><?= number_format($line['don_gia'], 0, ',', '.') ?>₫<br><span class="text-muted"><?= htmlspecialchars($line['ghi_chu']) ?></span></td>
@@ -59,8 +46,8 @@
             </table>
 
             <div class="d-flex justify-content-between align-items-center border-top pt-2 mb-3">
-                <span class="tong-du-kien">Tổng tiền dự kiến:</span>
-                <span class="tong-du-kien text-primary"><?= number_format($tong_du_kien, 0, ',', '.') ?>₫</span>
+                <span class="fw-bold">Tổng tiền dự kiến:</span>
+                <span class="fw-bold text-primary"><?= number_format($tong_du_kien ?? 0, 0, ',', '.') ?>₫</span>
             </div>
 
             <p class="small text-muted mb-3">
@@ -69,11 +56,11 @@
 
             <div class="d-grid gap-2">
                 <a href="?route=customer.jobs" class="btn btn-primary">Xem đơn của tôi</a>
-                <a href="?route=job.create" class="btn btn-outline-secondary">Đặt thêm đơn</a>
+                <a href="?route=customer.create" class="btn btn-outline-secondary">Đặt thêm đơn</a>
             </div>
         </div>
     </div>
+
 </div>
 
-</body>
-</html>
+<?php include __DIR__ . '/../layout/footer.php'; ?>

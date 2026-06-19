@@ -1,61 +1,27 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Goi tho</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body {
-            font-size: 16px;
-        }
-        h5 {
-            font-size: 1.1rem;
-            font-weight: 600;
-        }
-        .form-label {
-            font-size: 0.95rem;
-            font-weight: 500;
-        }
-        .form-control,
-        .form-select,
-        .btn {
-            font-size: 0.95rem;
-        }
-        small.text-muted,
-        small.text-danger {
-            font-size: 0.8rem;
-        }
-        textarea.form-control::placeholder {
-            font-size: 0.875rem;
-        }
-        .form-label.nho {
-            font-size: 0.875rem;
-        }
-    </style>
-</head>
-<body class="bg-light">
+<?php include __DIR__ . '/../layout/header.php'; ?>
 
 <div class="container py-4">
 
     <div class="mb-3 d-flex justify-content-between align-items-center">
-        <h5 class="mb-0">Bạn cần làm việc gì?</h5>
+        <div>
+            <h5 class="mb-0">Bạn cần làm việc gì?</h5>
+        </div>
         <a href="?route=customer.jobs" class="btn btn-outline-secondary btn-sm">Đơn của tôi</a>
     </div>
 
     <div class="card shadow-sm">
         <div class="card-body">
 
-            <form id="form_goi_tho" method="POST" action="?route=job.store" enctype="multipart/form-data">
+            <form id="form_goi_tho" method="POST" action="?route=customer.store" enctype="multipart/form-data">
 
                 <div class="mb-3">
-                    <label class="form-label">Tên công việc</label>
-                    <input type="text" name="tieu_de" id="tieu_de" class="form-control" maxlength="255" required>
-                    <small id="err_tieu_de" class="text-danger d-none">Vui long nhap tieu de cong viec.</small>
+                    <label class="form-label">Tiêu đề yêu cầu</label>
+                    <input type="text" name="tieu_de" id="tieu_de" class="form-control" maxlength="255" placeholder="Ví dụ: Sửa chập điện, Thay ống nước..." required>
+                    <small id="err_tieu_de" class="text-danger d-none">Vui lòng nhập tiêu đề công việc.</small>
                 </div>
 
                 <div class="mb-3">
-                    <label class="form-label">Danh mục công việc</label>
+                    <label class="form-label">Chọn loại công việc</label>
                     <select name="danh_muc_id" id="danh_muc_id" class="form-select" required>
                         <option value="">-- Chọn danh mục --</option>
                         <?php foreach ($danh_muc as $dm): ?>
@@ -87,7 +53,7 @@
 
                 <div class="mb-3">
                     <label class="form-label">Mô tả yêu cầu</label>
-                    <textarea name="mo_ta" class="form-control" rows="4" maxlength="2000" placeholder="Mô tả cụ thể yêu cầu của bạn..."></textarea>
+                    <textarea name="mo_ta" class="form-control" rows="4" maxlength="2000" placeholder="Nhập mô tả ..."></textarea>
                 </div>
 
                 <div class="mb-3">
@@ -301,7 +267,7 @@ document.getElementById('form_goi_tho').addEventListener('submit', function (e) 
         }
     } else {
         if (!viDo || !kinhDo) {
-            hienLoi('err_dia_chi', 'Vui lòng bấm nút "Định vị trên bản đồ" trước khi xác nhận.');
+            hienLoi('err_dia_chi', 'Vui lòng bấm nút \"Định vị trên bản đồ\" trước khi xác nhận.');
             hopLe = false;
         }
     }
@@ -312,5 +278,4 @@ document.getElementById('form_goi_tho').addEventListener('submit', function (e) 
 });
 </script>
 
-</body>
-</html>
+<?php include __DIR__ . '/../layout/footer.php'; ?>

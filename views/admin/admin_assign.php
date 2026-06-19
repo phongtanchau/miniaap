@@ -17,6 +17,12 @@
         <p class="mb-1"><strong>Công việc:</strong> <?= htmlspecialchars($job['tieu_de']) ?></p>
         <p class="mb-1"><strong>Loại công việc:</strong> <?= htmlspecialchars($job['ten_danh_muc'] ?? 'Không rõ') ?></p>
         <p class="mb-1"><strong>Địa chỉ:</strong> <?= htmlspecialchars($job['dia_chi']) ?></p>
+        <p class="mb-1"><strong>Khách hàng:</strong>
+            <?= !empty($job['ten_khach']) ? htmlspecialchars($job['ten_khach']) : '<span class="text-muted">Không rõ</span>' ?>
+            <?php if (!empty($job['sdt_khach'])): ?>
+                <span class="text-muted">(<?= htmlspecialchars($job['sdt_khach']) ?>)</span>
+            <?php endif; ?>
+        </p>
     </div>
 
     <form method="POST" action="?route=admin.assign.save">

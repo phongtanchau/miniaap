@@ -29,7 +29,7 @@ class JobController {
             $bang_gia_theo_danh_muc[$dm_id][] = $bg;
         }
 
-        include __DIR__ . '/../views/customer/job_create.php';
+        include __DIR__ . '/../views/job/job_create.php';
     }
 
     public function store() {
@@ -202,7 +202,7 @@ class JobController {
             ];
         }
 
-        include __DIR__ . '/../views/customer/job_bill.php';
+        include __DIR__ . '/../views/job/job_bill.php';
     }
 
     public function success() {

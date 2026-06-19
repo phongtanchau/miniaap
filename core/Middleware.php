@@ -46,7 +46,13 @@ class Middleware {
 
         } else {
 
-            header("Location: /?route=dev.panel");
+            $route = $_GET['route'] ?? '';
+            if (is_string($route) && str_starts_with($route, 'admin.')) {
+                $next = rawurlencode($route);
+                header("Location: ?route=admin.login&next=" . $next);
+            } else {
+                header("Location: ?route=dev.panel");
+            }
             exit;
 
         }
